@@ -14,6 +14,21 @@ Python 3.11 or 3.12. MIT licensed.
 > repository shortly. 连续环境与离散网格环境实验的代码正在整理中，稍后上传。
 
 
+## Repository layout
+
+The paper evaluates ABC-EM in three environments. This repository mirrors that
+structure:
+
+| Directory | Environment | Status |
+|---|---|---|
+| `simple_tag/` | Simple Tag pursuit--evasion benchmark | available |
+| `discrete_grid_world/` | 7x7 discrete grid world | code being organized |
+| `continuous_arena/` | continuous adversarial arena | code being organized |
+
+Only the Simple Tag implementation is released at this stage. The code for the
+discrete grid-world and continuous-arena experiments is being organized and will
+be uploaded to the corresponding directories shortly. 离散网格环境与连续竞技场实验的代码正在整理中，稍后上传。
+
 ## Install
 
 ```sh
