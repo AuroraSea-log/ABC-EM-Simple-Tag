@@ -8,6 +8,12 @@ changing.
 
 Python 3.11 or 3.12. MIT licensed.
 
+> **Note on code availability.** The Simple Tag implementation in this repository is
+> complete and runnable. The code for the **discrete grid-world** and **continuous
+> arena** experiments is currently being organized and will be uploaded to this
+> repository shortly. 连续环境与离散网格环境实验的代码正在整理中，稍后上传。
+
+
 ## Install
 
 ```sh
